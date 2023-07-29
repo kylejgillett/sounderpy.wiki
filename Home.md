@@ -15,8 +15,9 @@
 
 
 -----
+## What is SounderPy:
 
-This script is used to access vertical profile data for calculations or plotting of a vertical profile (sounding). 
+- SounderPy is a Python package used to access vertical profile data for calculations or plotting of a vertical profile (sounding). SounderPy's main use is for getting the data, but some basic plotting tools are included.
 
 ## SounderPy is currently capable of accessing and processing data from:
 
@@ -26,7 +27,6 @@ This script is used to access vertical profile data for calculations or plotting
 - The University of Wyoming RAOB archive [1973-present, depending on station]
 - Iowa State University's RAOB archive [1945-present, depending on station]
 
-## SounderPy is used for:
-- Accessing and loading raw vertical profile data from the sources listed above
-- Parsing these raw data into a clean & simple-to-use format for calculations and plotting
-- SounderPy offers a built-in quick MetPy plotting function, but sounderPy itself is meant as a source for accessing data -- not for plotting (that may be a future package ;) )
+## Why SounderPy?
+- Sometimes data is tough to find, and often times is even tougher to get it in the format you like. SounderPy gets you this data!
+- The code needed for loading and parsing vertical data (especially from models) can be large and messy. SounderPy keeps it hidden away in a PyPi package -- just import and call sounderPy functions to keep your code clean!
