@@ -1,8 +1,8 @@
 ![](https://user-images.githubusercontent.com/100786530/251580013-2e9477c9-e36a-4163-accb-fe46780058dd.png)
 
 
-## Quick Links: 
-* Getting Started
-* SounderPy Tools
-* Basic Use
-* Examples
+# QUICK LINKS: 
+* [GETTING STARTED](https://github.com/kylejgillett/sounderpy/wiki/Getting-Started)
+* [GETTING DATA](https://github.com/kylejgillett/sounderpy/wiki/Getting-Sounding-Data) 
+* [HELPER TOOLS](https://github.com/kylejgillett/sounderpy/wiki/Helper-Functions)
+* [EXAMPLES]()
