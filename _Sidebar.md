@@ -6,3 +6,4 @@
 * [GETTING DATA](https://github.com/kylejgillett/sounderpy/wiki/Getting-Sounding-Data) 
 * [HELPER TOOLS](https://github.com/kylejgillett/sounderpy/wiki/Helper-Functions)
 * [EXAMPLES]()
+* [SOUNDERPY NEWS]()
