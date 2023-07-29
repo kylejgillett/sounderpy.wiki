@@ -1,6 +1,14 @@
 # Tools included in sounderpy that get you data!
+### SounderPy is currently capable of accessing and processing data from:
 
+- ECMWF CDS ERA5 reanalysis [1940-present] *note: you must set up an account through the CDS to unlock ERA5 data. (see: https://cds.climate.copernicus.eu/api-how-to)
+- UNIDATA THREDDS TDS RAP reanalysis [2005-present]
+- UNIDATA THREDDS TDS RUC reanalysis [2005-2020]
+- The University of Wyoming RAOB archive [1973-present, depending on station]
+- Iowa State University's RAOB archive [1945-present, depending on station]
 
+-----
+## MODEL DATA | RAP, RUC AND ERA5
 - #### `get_model_data(method, latlons, year, month, day, hour, domain='point')`
   - function used to access model profile data from the ERA5, RAP or RUC
   - ##### PARAMETERS
@@ -19,7 +27,9 @@
           raw_data = spy.get_model_data('rap', [42.3, -97.3], '2014', '06', '16', '18')
           raw_data = spy.get_model_data('era5', [42.3, -97.3], '2014', '06', '16', '18')
     *note: method 'rap-ruc' will try for RAP data first, if the data is not available, then  it will try for RUC data*
---------
+
+------
+## OBSERVED DATA | RAOB & IGRAv2
 - #### `get_obs_data(station, year, month, day, hour)`
   - function used to access *and* parse RAOB profile data
   - this function will search both UW & ISU for desired station and date
