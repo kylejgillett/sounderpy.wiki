@@ -55,6 +55,11 @@
     ```.py
     clean_data = spy.parse_data(raw_data)
     ```
+
+    if you want to use a one-liner for both functions use this: 
+    ```
+    clean_data = spy.parse_data(spy.get_model_data('rap-ruc', spy.raob_latlon('OAX'), '2014', '06', '16', '18'))
+    ```
 -----
 
 ## 4. Getting Observed Data:
