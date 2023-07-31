@@ -16,6 +16,7 @@
         *note: you can use this lat/lon pair list when calling get_model_data()!*
      
 -----
+
    - #### `raob_latlon(raob_site)`
       Get a lat/lon pair for a RAOB site
       - ##### PARAMETERS
@@ -25,6 +26,32 @@
               latlon:     list     lat lon pair for requested RAOB site in a list
       - ##### EXAMPLES
               latlon = spy.raob_latlon('OUN')
+          *note: you can use this lat/lon pair list when calling get_model_data()!*
+
+-----
+
+   - #### `igra_latlon(igra_site)`
+      Get a lat/lon pair for a IGRAv2 site
+      - ##### PARAMETERS
+              name       dtype    required   example          explanation 
+              igra_site  str      yes       'GMM00010393'     11 digit IGRAv2 site id
+      - ##### RETURNS
+              latlon:     list     lat lon pair for requested IGRA site in a list
+      - ##### EXAMPLES
+              latlon = spy.igra_latlon('GMM00010393')
+          *note: you can use this lat/lon pair list when calling get_model_data()!*
+
+------
+      
+   - #### `buoy_latlon(buoy_site)`
+      Get a lat/lon pair for a Buoy site
+      - ##### PARAMETERS
+              name       dtype    required   example         explanation 
+              buoy_site  str      yes       '42080'          5 digit buoy site id
+      - ##### RETURNS
+              latlon:     list     lat lon pair for requested buoy site in a list
+      - ##### EXAMPLES
+              latlon = spy.buoy_latlon('41001')
           *note: you can use this lat/lon pair list when calling get_model_data()!*
    
 -----
