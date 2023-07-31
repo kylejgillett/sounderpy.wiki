@@ -84,7 +84,10 @@
 
   - ##### EXAMPLES
       To access past model runs:
+
           clean_data = spy.get_bufkit_data('rap', 'KMOP', 6, '2014', '06', '16', '18')
+
       To access the most recent run:
+
           clean_data = spy.get_bufkit_data('hrrr', 'KMBS', 3)
    
