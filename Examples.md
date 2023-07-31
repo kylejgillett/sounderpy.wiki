@@ -35,7 +35,7 @@
     ```
 
     Now we can use the get_model_data() function, which takes these keyword arguments:
-    + method: the model you want to access. ('rap-ruc', era5')
+    + method: the model you want to access. ('rap-ruc', 'era5')
     + latlon: the lat/lon point list we made above
     + the year, month, day, and hour we defined above. 
     
@@ -48,7 +48,7 @@
 ## 3. Cleaning up the data for use
 ### Above we loaded raw data, let's get it cleaned up and ready for use. 
 - #### Cleaning data is easy! 
-    Above we created the `raw_data` variable which contains raw and tough-to-use model data we can use the `parse_data()` function to "clean it up". This function takes one argument, which is `raw_data`!
+    Above we created the `raw_data` variable which contains raw and tough-to-use model data. Now we can use the `parse_data()` function to "clean it up". This function takes one argument, which is `raw_data`!
 
     *NOTE: This is only needed for **model data**, observed data will come "clean".*
 
@@ -56,7 +56,7 @@
     clean_data = spy.parse_data(raw_data)
     ```
 
-    if you want to use a one-liner for both functions use this: 
+    if you want to use a one-liner for both functions, use this: 
     ```
     clean_data = spy.parse_data(spy.get_model_data('rap-ruc', spy.raob_latlon('OAX'), '2014', '06', '16', '18'))
     ```
