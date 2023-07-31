@@ -3,7 +3,8 @@
 
 <div align="center">
 <img src="https://github.com/kylejgillett/sounderpy/assets/100786530/2e9477c9-e36a-4163-accb-fe46780058dd" width="250">
-</div>
+
+
 
 [![PyPI Package](https://img.shields.io/pypi/v/sounderpy.svg)](https://pypi.python.org/pypi/sounderpy/)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/sounderpy.svg)](https://pypi.python.org/pypi/sounderpy/)
@@ -13,6 +14,7 @@
 [![Maintainer](https://img.shields.io/badge/maintainer-kylejgillett-blue)](https://github.com/kylejgillett)
 [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/)
 
+</div>
 
 -----
 ## What is SounderPy:
@@ -21,11 +23,16 @@
 
 ## SounderPy is currently capable of accessing and processing data from:
 
+#### MODELED
 - ECMWF CDS ERA5 reanalysis [1940-present] *note: you must set up an account through the CDS to unlock ERA5 data. (see: https://cds.climate.copernicus.eu/api-how-to)
 - UNIDATA THREDDS TDS RAP reanalysis [2005-present]
 - UNIDATA THREDDS TDS RUC reanalysis [2005-2020]
+- Iowa State University's BUFKIT archive [2011-present, depending on station & model]
+- UNIDATA THREDDS TDS RAP-most-recent-analysis [now, most recent analysis only]
+#### OBSERVED 
 - The University of Wyoming RAOB archive [1973-present, depending on station]
 - Iowa State University's RAOB archive [1945-present, depending on station]
+- The IGRAv2 Observed profile archive [1905-present, depending on station]
 
 ## Why SounderPy?
 - Sometimes data is tough to find, and often times is even tougher to get it in the format you like. SounderPy gets you this data!
