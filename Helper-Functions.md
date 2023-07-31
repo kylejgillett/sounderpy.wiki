@@ -2,7 +2,8 @@
 # SounderPy Helper Functions 
 ### Several helper functions are included within SounderPy that a user may find useful when working with sounding data
 
-----
+
+## FINDING LAT-LON PAIRS
 
   - #### `metar_latlon(metar_site)`
       Get a lat/lon pair for a METAR site
@@ -56,6 +57,33 @@
    
 -----
 
+  
+## SOUNDING DATA TO A FILE
+   - #### `to_cm1(clean_data, filename=None)`
+      Create a CM1 input_sounding file or sounding data
+     - ##### PARAMETERS
+              name           dtype      required      explanation 
+              clean_data:    dict,      yes,          dict of clean sounding data
+              filename:      str        no
+     - ##### RETURNS
+              name           dtype      explanation 
+              'file_name'    file,      file of sounding data in a CM1 input_sounding format 
+              
+              *Derived from Kelton Halbert / Leigh Orf via github: https://github.com/leighorf/LOFS-read/blob/master/bin/sndmod*
+   - #### `to_csv(clean_data, filename=None)`
+      Create a CSV file of sounding data
+     - ##### PARAMETERS
+              name           dtype      required      explanation 
+              clean_data:    dict,      yes,          dict of clean sounding data
+              filename:      str        no
+     - ##### RETURNS
+              name           dtype      explanation 
+              'file_name'    file,      CSV file of sounding data 
+  
+
+## OTHER HELPER FUNCTIONS   
+
+
    - #### `interp_data(variable, heights, step=100)`
       Interpolate vertical data 
      - ##### PARAMETERS
@@ -68,8 +96,8 @@
               varinterp:  array,  array of interpolated data 
       - ##### EXAMPLES
               interp_temp = spy.interp_data(temp, heights, step=100)
-  
------  
+
+-----
 
    - #### `find_nearest(array, value)`
       Find the index of the nearest value of an array
