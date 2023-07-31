@@ -83,6 +83,8 @@
           clean_data: a dict of cleaned profile data ready to use for plotting
 
   - ##### EXAMPLES
-          raw_data = spy.get_model_data('rap', [42.3, -97.3], '2014', '06', '16', '18')
-          raw_data = spy.get_model_data('era5', [42.3, -97.3], '2014', '06', '16', '18')
-    *note: method 'rap-ruc' will try for RAP data first, if the data is not available, then  it will try for RUC data*
+      To access past model runs:
+          clean_data = spy.get_bufkit_data('rap', 'KMOP', 6, '2014', '06', '16', '18')
+      To access the most recent run:
+          clean_data = spy.get_bufkit_data('hrrr', 'KMBS', 3)
+   
