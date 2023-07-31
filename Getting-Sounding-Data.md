@@ -6,8 +6,12 @@
 - UNIDATA THREDDS TDS RUC reanalysis [2005-2020]
 - The University of Wyoming RAOB archive [1973-present, depending on station]
 - Iowa State University's RAOB archive [1945-present, depending on station]
+- The IGRAv2 Observed profile archive [1905-present, depending on station]
+- Iowa State University's BUFKIT archive [2011-present, depending on station & model]
+- UNIDATA THREDDS TDS RAP-most-recent-analysis [now, most recent analysis only]
 
 -----
+
 ## MODEL DATA | RAP, RUC AND ERA5
 - #### `get_model_data(method, latlons, year, month, day, hour, domain='point')`
   - function used to access model profile data from the ERA5, RAP or RUC
@@ -58,3 +62,27 @@
           clean_data: a dict of cleaned profile data ready to use for plotting
   - ##### EXAMPLES
           clean_data = spy.parse_data(raw_data)
+
+-----
+
+## BUFKIT DATA | GFS, NAM, NAM4KM, RAP, HRRR
+- #### `get_bufkit_data(model, station, fcst_hour, run_year=None, run_month=None, run_day=None, run_hour=None)`
+  - function used to access vertical profile data from the massive IEM BUFKIT archive
+    A full list of valid BUFKIT sites can be found [here](https://raw.githubusercontent.com/kylejgillett/sounderpy/main/txt_files/BUFKIT-STATIONS.txt)
+  - ##### PARAMETERS
+          name      dtype  required  example         explanation 
+          model:     str,    yes,    'rap'           model data source: 'gfs', 'nam', 'nam4km', 'rap', 'hrrr'.
+          station:   str,    yes,    'KMOP'          Valid BUFKIT site ID
+          fcst_hour  int,    yes,    6               Valid forecast hour. Ex: 12z HRRR @ fcst_hour of 6 = 18z
+          run_year:  str,    no,     '2014'          4 digit year (UTC)
+          run_month: str,    no,     '06'            2 digit month (UTC)
+          run_day:   str,    no,     '16'            2 digit day (UTC)
+          run_hour:  str,    no,     '20'            2 digit hour (UTC)
+
+  - ##### RETURNS
+          clean_data: a dict of cleaned profile data ready to use for plotting
+
+  - ##### EXAMPLES
+          raw_data = spy.get_model_data('rap', [42.3, -97.3], '2014', '06', '16', '18')
+          raw_data = spy.get_model_data('era5', [42.3, -97.3], '2014', '06', '16', '18')
+    *note: method 'rap-ruc' will try for RAP data first, if the data is not available, then  it will try for RUC data*
