@@ -32,6 +32,7 @@
           raw_data = spy.get_model_data('era5', [42.3, -97.3], '2014', '06', '16', '18')
           raw_data = spy.get_model_data('rap-now', [42.3, -97.3])
     *note: method 'rap-ruc' will try for RAP data first, if the data is not available, then  it will try for RUC data*
+
     *note: method 'rap-now' does not require the date kwargs, so they can be set to any date*
 
 ------
