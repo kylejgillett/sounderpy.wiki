@@ -31,6 +31,19 @@
 
 -----
 
+   - #### `bufkit_latlon(bufkit_site)`
+      Get a lat/lon pair for a bufkit site
+      - ##### PARAMETERS
+              name        dtype    required   example   explanation 
+              bufkit_site  str     yes        'KMOP'     3-4 digit BUFKIT site id
+      - ##### RETURNS
+              latlon:     list     lat lon pair for the requested BUFKIT site in a list
+      - ##### EXAMPLES
+              latlon = spy.bufkit_latlon('KMOP')
+          *note: you can use this lat/lon pair list when calling get_model_data()!*
+
+-----
+
    - #### `igra_latlon(igra_site)`
       Get a lat/lon pair for a IGRAv2 site
       - ##### PARAMETERS
