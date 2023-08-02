@@ -12,7 +12,7 @@
 
 -----
 
-## MODEL DATA | RAP, RUC AND ERA5
+## MODEL DATA | RAP, RUC AND ERA5 REANALYSIS + RAP MOST RECENT ANALYSIS 
 - #### `get_model_data(method, latlons, year, month, day, hour, domain='point')`
   - function used to access model profile data from the ERA5, RAP or RUC
   - ##### PARAMETERS
