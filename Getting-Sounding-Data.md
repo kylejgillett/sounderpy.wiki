@@ -38,11 +38,11 @@
 ------
 ## OBSERVED DATA | RAOB & IGRAv2
 - #### `get_obs_data(station, year, month, day, hour)`
-  - function used to access *and* parse RAOB profile data
-  - this function will search both UW & ISU for desired station and date
+  - function used to access *and* parse RAOB & IGRAv2 profile data
+  - this function will search both UW & ISU or the IGRAv2 archives for desired station and date
   - ##### PARAMETERS
           name      dtype  required  example         explanation 
-          station:   str,    yes,    'OAX'           3 digit RAOB station identifier
+          station:   str,    yes,    'OAX'           3 digit RAOB station identifier, or 11 digit IGRAv2 site ID
           year:      str,    yes,    '2014'          4 digit year (UTC)
           month:     str,    yes,    '06'            2 digit month (UTC)
           day:       str,    yes,    '16'            2 digit day (UTC)
@@ -51,6 +51,9 @@
           clean_data: a dict of cleaned profile data ready to use for plotting
   - ##### EXAMPLES
           clean_data = spy.get_obs_data('OAX', '2014', '06', '16', '18')
+          clean_data = spy.get_obs_data('GMM00010393', '2014', '06', '16', '00')
+
+    *note: this function will first compare the user's station kwarg to a list of site ID's to determine what dataset (RAOB or IGRAv2) to try first*
 
     *note: this function will first attempt to get data from the UW archive, if it is not available from UW then it will search the ISU IEM archive*
 
