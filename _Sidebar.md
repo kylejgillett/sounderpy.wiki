@@ -5,5 +5,6 @@
 * [GETTING STARTED](https://github.com/kylejgillett/sounderpy/wiki/Getting-Started)
 * [GETTING DATA](https://github.com/kylejgillett/sounderpy/wiki/Getting-Sounding-Data) 
 * [HELPER TOOLS](https://github.com/kylejgillett/sounderpy/wiki/Helper-Functions)
-* [EXAMPLES]()
-* [SOUNDERPY NEWS]()
+* [PLOTTING DATA](https://github.com/kylejgillett/sounderpy/wiki/Plotting-SounderPy-Data)
+* [EXAMPLES](https://github.com/kylejgillett/sounderpy/wiki/Examples)
+* [SOUNDERPY NEWS](https://github.com/kylejgillett/sounderpy/wiki/SounderPy-News)
