@@ -10,10 +10,6 @@
     ```
     import sounderpy as spy
     ```
-- #### take a quick look of the docs:
-    ```
-    spy.get_docs()
-    ```
 -----
 
 ## 2. Getting Model Data:
