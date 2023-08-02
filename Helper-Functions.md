@@ -70,6 +70,9 @@
               'file_name'    file,      file of sounding data in a CM1 input_sounding format 
               
               *Derived from Kelton Halbert / Leigh Orf via github: https://github.com/leighorf/LOFS-read/blob/master/bin/sndmod*
+
+-----
+
    - #### `to_csv(clean_data, filename=None)`
       Create a CSV file of sounding data
      - ##### PARAMETERS
