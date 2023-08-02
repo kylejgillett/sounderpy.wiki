@@ -24,3 +24,12 @@
           img: MetPy Hodograph Plot
   - ##### EXAMPLES
           spy.metpy_hodograph(clean_data)
+
+------
+### EXAMPLE HODOGRAPH: 
+
+![example-hodo_RAP_06162014-20z](https://github.com/kylejgillett/sounderpy/assets/100786530/a6196e0d-14db-4231-aa11-8a127f18fd84)
+
+
+### EXAMPLE SOUNDING: 
+![example-sounding_RAP_06162014-20z](https://github.com/kylejgillett/sounderpy/assets/100786530/84fee9e2-3204-4002-b62e-c84ac9e3f504)
