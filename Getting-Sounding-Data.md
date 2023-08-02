@@ -74,7 +74,8 @@
 ## BUFKIT DATA | GFS, NAM, NAM4KM, RAP, HRRR
 - #### `get_bufkit_data(model, station, fcst_hour, run_year=None, run_month=None, run_day=None, run_hour=None)`
   - function used to access vertical profile data from the massive IEM BUFKIT archive
-    A full list of valid BUFKIT sites can be found [here](https://raw.githubusercontent.com/kylejgillett/sounderpy/main/txt_files/BUFKIT-STATIONS.txt)
+
+  - A full list of valid BUFKIT sites can be found [here](https://raw.githubusercontent.com/kylejgillett/sounderpy/main/txt_files/BUFKIT-STATIONS.txt)
   - ##### PARAMETERS
           name      dtype  required  example         explanation 
           model:     str,    yes,    'rap'           model data source: 'gfs', 'nam', 'nam4km', 'rap', 'hrrr'.
