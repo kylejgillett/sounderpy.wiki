@@ -12,9 +12,13 @@
 
 -----
 
-## MODEL DATA | RAP, RUC AND ERA5 REANALYSIS + RAP MOST RECENT ANALYSIS 
-- #### `get_model_data(method, latlons, year, month, day, hour, domain='point')`
+## MODEL REANALYSIS DATA | RAP, RUC AND ERA5 REANALYSIS + RAP MOST RECENT ANALYSIS 
+- ### `get_model_data(method, latlons, year, month, day, hour, domain='point')`
+
   - function used to access model profile data from the ERA5, RAP or RUC
+  - This data is *reanalysis*, therefore not a forecast & not entirely representative of the actual atmosphere. 
+
+
   - ##### PARAMETERS
           name      dtype  required  example         explanation 
           method:    str,    yes,    'rap'           model data source: 'rap-ruc', 'era5' 
@@ -35,9 +39,23 @@
 
     *note: method 'rap-now' does not require the date kwargs, so they can be set to any date*
 
+### After using `get_model_data()`, use `parse_data()` to clean it up:
+
+- ### `parse_data(raw_data)`
+
+  - function used to parse and clean up raw model data *NOTE: only needed for *model data*
+
+  - ##### PARAMETERS
+          name       dtype    required   example      explanation 
+          raw_data: dataset,    yes,    raw_data      raw_data is produced by get_model_data()
+  - ##### RETURNS
+          clean_data: a dict of cleaned profile data ready to use for plotting
+  - ##### EXAMPLES
+          clean_data = spy.parse_data(raw_data)
+
 ------
 ## OBSERVED DATA | RAOB & IGRAv2
-- #### `get_obs_data(station, year, month, day, hour)`
+- ### `get_obs_data(station, year, month, day, hour)`
   - function used to access *and* parse RAOB & IGRAv2 profile data
   - this function will search both UW & ISU or the IGRAv2 archives for desired station and date
   - ##### PARAMETERS
@@ -57,31 +75,28 @@
 
     *note: this function will first attempt to get data from the UW archive, if it is not available from UW then it will search the ISU IEM archive*
 
---------
-
-- #### `parse_data(raw_data)`
-  - function used to parse and clean up raw model data *NOTE: only needed for *model data*
-  - ##### PARAMETERS
-          name       dtype    required   example      explanation 
-          raw_data: dataset,    yes,    raw_data      raw_data is produced by get_model_data()
-  - ##### RETURNS
-          clean_data: a dict of cleaned profile data ready to use for plotting
-  - ##### EXAMPLES
-          clean_data = spy.parse_data(raw_data)
-
 -----
 
-## BUFKIT DATA | GFS, NAM, NAMNEST, RAP, HRRR, SREF & HIRESW
-- #### `get_bufkit_data(model, station, fcst_hour, run_year=None, run_month=None, run_day=None, run_hour=None)`
-  - function used to access vertical profile data from the massive IEM BUFKIT archive
+## BUFKIT FORECAST DATA | GFS, NAM, NAMNEST, RAP, HRRR, SREF & HIRESW
+- ### `get_bufkit_data(model, station, fcst_hour, run_year=None, run_month=None, run_day=None, run_hour=None)`
 
-  - A full list of valid BUFKIT sites can be found [here](https://raw.githubusercontent.com/kylejgillett/sounderpy/main/txt_files/BUFKIT-STATIONS.txt)
+  - function used to access BUFKIT vertical profile data
+  - This data is *forecast* data. Users must note that BUFKIT data is model data loaded for *specific designated BUFKIT sites*. 
+  - To learn more about BUFKIT check out [the IEM BUFKIT warehouse](https://meteor.geol.iastate.edu/~ckarsten/bufkit/bufkit.html)
+ 
+  ## AVAILABLE BUFKIT SITES:
+  - Iowa State University's IEM BUFKIT warehouse [BUFKIT site map](https://meteor.geol.iastate.edu/~ckarsten/bufkit/data/)
+  - Penn State University's BUFKIT warehouse [BUFKIT site map](http://www.meteo.psu.edu/bufkit/DomainNAMRAP_NAM_12.html)
+
 
   ## AVAILABLE MODEL DATA
   - #### MOST RECENT MODEL RUNS: 
        - GFS, NAM, NAMNEST, RAP, HRRR, SREF & HIRESW
+       - via Penn State's BUFKIT Warehouse
   - #### ARCHIVE MODEL RUNS: 
        - GFS, NAM, NAMNEST, RAP, HRRR
+       - via Iowa State's BUFKIT Warehouse
+
 
   - ##### PARAMETERS
           name      dtype  required  example         explanation 
