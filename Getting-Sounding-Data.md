@@ -71,14 +71,21 @@
 
 -----
 
-## BUFKIT DATA | GFS, NAM, NAM4KM, RAP, HRRR
+## BUFKIT DATA | GFS, NAM, NAMNEST, RAP, HRRR, SREF & HIRESW
 - #### `get_bufkit_data(model, station, fcst_hour, run_year=None, run_month=None, run_day=None, run_hour=None)`
   - function used to access vertical profile data from the massive IEM BUFKIT archive
 
   - A full list of valid BUFKIT sites can be found [here](https://raw.githubusercontent.com/kylejgillett/sounderpy/main/txt_files/BUFKIT-STATIONS.txt)
+
+  ## AVAILABLE MODEL DATA
+  - #### MOST RECENT MODEL RUNS: 
+       - GFS, NAM, NAMNEST, RAP, HRRR, SREF & HIRESW
+  - #### ARCHIVE MODEL RUNS: 
+       - GFS, NAM, NAMNEST, RAP, HRRR
+
   - ##### PARAMETERS
           name      dtype  required  example         explanation 
-          model:     str,    yes,    'rap'           model data source: 'gfs', 'nam', 'nam4km', 'rap', 'hrrr'.
+          model:     str,    yes,    'rap'           model data source: 'gfs', 'nam', 'nam4km', 'rap', 'hrrr', 'hiresw', 'sref'.
           station:   str,    yes,    'KMOP'          Valid BUFKIT site ID
           fcst_hour  int,    yes,    6               Valid forecast hour. Ex: 12z HRRR @ fcst_hour of 6 = 18z
           run_year:  str,    no,     '2014'          4 digit year (UTC)
