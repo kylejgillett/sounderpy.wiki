@@ -23,16 +23,15 @@
 
 ## SounderPy is currently capable of accessing and processing data from:
 
-#### MODELED
 - ECMWF CDS ERA5 reanalysis [1940-present] *note: you must set up an account through the CDS to unlock ERA5 data. (see: https://cds.climate.copernicus.eu/api-how-to)
 - UNIDATA THREDDS TDS RAP reanalysis [2005-present]
 - UNIDATA THREDDS TDS RUC reanalysis [2005-2020]
-- Iowa State University's BUFKIT archive [2011-present, depending on station & model]
-- UNIDATA THREDDS TDS RAP-most-recent-analysis [now, most recent analysis only]
-#### OBSERVED 
 - The University of Wyoming RAOB archive [1973-present, depending on station]
 - Iowa State University's RAOB archive [1945-present, depending on station]
 - The IGRAv2 Observed profile archive [1905-present, depending on station]
+- Iowa State University's BUFKIT archive [2011-present, depending on station & model]
+- Penn State University's BUFKIT archive [most-recent run, depending on station & model]
+- UNIDATA THREDDS TDS RAP-most-recent-analysis [now, most recent analysis only]
 
 ## Why SounderPy?
 - Sometimes data is tough to find, and often times is even tougher to get it in the format you like. SounderPy gets you this data!
