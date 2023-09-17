@@ -11,19 +11,20 @@
 - Penn State University's BUFKIT archive [most recent run, depending on station & model]
 - UNIDATA THREDDS TDS RAP-most-recent-analysis [now, most recent analysis only]
 - OU Aircraft Communications, Addressing and Reporting System (ACARS) [2019-present]
+- NCEP FNL 0.25deg Gridded Reanalysis Dataset [2021-present]
 
 -----
 
-## MODEL REANALYSIS DATA | RAP, RUC AND ERA5 REANALYSIS + RAP MOST RECENT ANALYSIS 
+## MODEL REANALYSIS DATA | RAP, RUC, NCEP, AND ERA5 REANALYSIS + RAP MOST RECENT ANALYSIS 
 - ### `get_model_data(method, latlons, year, month, day, hour, domain='point')`
 
-  - function used to access model profile data from the ERA5, RAP or RUC
+  - function used to access model reanalysis profile data from the ERA5, RAP or RUC, & NCEP FNL 
   - This data is *reanalysis*, therefore not a forecast & not entirely representative of the actual atmosphere. 
 
 
   - ##### PARAMETERS
           name      dtype  required  example         explanation 
-          method:    str,    yes,    'rap'           model data source: 'rap-ruc', 'era5' 
+          method:    str,    yes,    'rap'           model data source: 'rap-ruc', 'era5', 'ncep'
           latlon:    list,   yes,    [42.3, -97.3]   ordered list of lat, lon points 
           year:      str,    yes,    '2014'          4 digit year (UTC)
           month:     str,    yes,    '06'            2 digit month (UTC)
@@ -32,14 +33,17 @@
           domain:    str,    no,     'point'         default='point', single lat/lon 'point' or 'map' for lat/lon box *under dev*
   - ##### RETURNS
           raw_data: for ERA5, an xarray.Dataset of ERA5 reanalysis data or
-          raw_data: for RAP/RUC, a netCDF4._netCDF4.Dataset of RAP/RUC reanalysis data
+          raw_data: for RAP/RUC & NCEP FNL, a netCDF4._netCDF4.Dataset of reanalysis data
   - ##### EXAMPLES
           raw_data = spy.get_model_data('rap-ruc', [42.3, -97.3], '2014', '06', '16', '18')
+          raw_data = spy.get_model_data('ncep', [42.3, -97.3], '2022', '05', '20', '18')
           raw_data = spy.get_model_data('era5', [42.3, -97.3], '2014', '06', '16', '18')
           raw_data = spy.get_model_data('rap-now', [42.3, -97.3])
     *note: method 'rap-ruc' will try for RAP data first, if the data is not available, then  it will try for RUC data*
 
     *note: method 'rap-now' does not require the date kwargs, so they can be set to any date*
+
+    *note: NCEP reanalysis is only available every 6 hours (00z, 06z, 12z, 18z)*
 
 ### After using `get_model_data()`, use `parse_data()` to clean it up:
 
