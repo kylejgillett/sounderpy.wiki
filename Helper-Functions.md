@@ -5,97 +5,47 @@
 
 ## FINDING LAT-LON PAIRS
 
-  - #### `metar_latlon(metar_site)`
-      Get a lat/lon pair for a METAR site
+  - #### `get_latlon(station_type, station_id)`
+      Get a lat/lon pair for a given station 
+
     - ##### PARAMETERS
-            name        dtype    required   example   explanation 
-            metar_site  str      yes        'KMBS'    4 digit METAR site id
+            name           dtype    required   example   explanation 
+            station_type   str      yes        'metar'   the station 'type' that corresponds with the given station ID
+            station_id     str      yes        'KMBS'    the station ID for the given station type.
     - ##### RETURNS
-            latlon:     list     lat lon pair for requested METAR site in a list
+            name       dtype   example             explanation 
+            latlon:    list    [42.32, -82.12]     lat lon pair for requested station type and station ID in a list
     - ##### EXAMPLES
-            latlon = spy.metar_latlon('KMBS')
+            latlon = spy.get_latlon('metar', 'KMBS')
+            latlon = spy.get_latlon('bufkit', 'KLAN')
+            latlon = spy.get_latlon('raob', 'DTX') 
+            latlon = spy.get_latlon('buoy', '45210')
         *note: you can use this lat/lon pair list when calling get_model_data()!*
-     
------
 
-   - #### `raob_latlon(raob_site)`
-      Get a lat/lon pair for a RAOB site
-      - ##### PARAMETERS
-              name        dtype    required   example   explanation 
-              raob_site  str      yes        'DTX'     3-4 digit RAOB site id
-      - ##### RETURNS
-              latlon:     list     lat lon pair for requested RAOB site in a list
-      - ##### EXAMPLES
-              latlon = spy.raob_latlon('OUN')
-          *note: you can use this lat/lon pair list when calling get_model_data()!*
 
------
-
-   - #### `bufkit_latlon(bufkit_site)`
-      Get a lat/lon pair for a bufkit site
-      - ##### PARAMETERS
-              name        dtype    required   example   explanation 
-              bufkit_site  str     yes        'KMOP'     3-4 digit BUFKIT site id
-      - ##### RETURNS
-              latlon:     list     lat lon pair for the requested BUFKIT site in a list
-      - ##### EXAMPLES
-              latlon = spy.bufkit_latlon('KMOP')
-          *note: you can use this lat/lon pair list when calling get_model_data()!*
-
------
-
-   - #### `igra_latlon(igra_site)`
-      Get a lat/lon pair for a IGRAv2 site
-      - ##### PARAMETERS
-              name       dtype    required   example          explanation 
-              igra_site  str      yes       'GMM00010393'     11 digit IGRAv2 site id
-      - ##### RETURNS
-              latlon:     list     lat lon pair for requested IGRA site in a list
-      - ##### EXAMPLES
-              latlon = spy.igra_latlon('GMM00010393')
-          *note: you can use this lat/lon pair list when calling get_model_data()!*
-
-------
-      
-   - #### `buoy_latlon(buoy_site)`
-      Get a lat/lon pair for a Buoy site
-      - ##### PARAMETERS
-              name       dtype    required   example         explanation 
-              buoy_site  str      yes       '42080'          5 digit buoy site id
-      - ##### RETURNS
-              latlon:     list     lat lon pair for requested buoy site in a list
-      - ##### EXAMPLES
-              latlon = spy.buoy_latlon('41001')
-          *note: you can use this lat/lon pair list when calling get_model_data()!*
-   
 -----
 
   
 ## SOUNDING DATA TO A FILE
-   - #### `to_cm1(clean_data, filename=None)`
-      Create a CM1 input_sounding file or sounding data
+
+   - #### `to_file(file_type, clean_data, filename=None)`
+      Create an output file of sounding data from SounderPy. (CSV, CM1, SHARPPY)
+
      - ##### PARAMETERS
               name           dtype      required      explanation 
-              clean_data:    dict,      yes,          dict of clean sounding data
+              file_type:     str        yes           a str representing the file type ('csv', 'cm1', 'sharppy')
+              clean_data:    dict       yes           dict of clean sounding data
               filename:      str        no
      - ##### RETURNS
               name           dtype      explanation 
-              'file_name'    file,      file of sounding data in a CM1 input_sounding format 
-              
-              *Derived from Kelton Halbert / Leigh Orf via github: https://github.com/leighorf/LOFS-read/blob/master/bin/sndmod*
+              'file_name'    file,      output file of sounding data
+     - ##### EXAMPLES
+            spy.to_file('csv', clean_data)
+            spy.to_file('cm1', clean_data)
+            spy.to_file('sharppy', clean_data)
 
------
 
-   - #### `to_csv(clean_data, filename=None)`
-      Create a CSV file of sounding data
-     - ##### PARAMETERS
-              name           dtype      required      explanation 
-              clean_data:    dict,      yes,          dict of clean sounding data
-              filename:      str        no
-     - ##### RETURNS
-              name           dtype      explanation 
-              'file_name'    file,      CSV file of sounding data 
-  
+
 
 ## OTHER HELPER FUNCTIONS   
 
