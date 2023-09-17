@@ -45,6 +45,8 @@
 
     *note: NCEP reanalysis is only available every 6 hours (00z, 06z, 12z, 18z)*
 
+
+
 ### After using `get_model_data()`, use `parse_data()` to clean it up:
 
 - ### `parse_data(raw_data)`
@@ -80,6 +82,8 @@
     *note: this function will first compare the user's station kwarg to a list of site ID's to determine what dataset (RAOB or IGRAv2) to try first*
 
     *note: this function will first attempt to get data from the UW archive, if it is not available from UW then it will search the ISU IEM archive*
+
+
 
 -----
 
@@ -125,4 +129,39 @@
       To access the most recent run:
 
           clean_data = spy.get_bufkit_data('hrrr', 'KMBS', 3)
+   
+
+
+-----
+
+## ACARS AIRCRAFT OBSERVATIONS
+
+- ### `acars_data(year, month, day, hour)`
+
+  - this Class sets up a 'connection' to ACARS data 
+  - to access this data, you must first use `.list_profiles()` to find available profiles for the date provided
+  - to get the data for a desired profile, copy the profile ID (ex: 'DTW_1254') and paste it in `.get_data()`. Examples of how to do this are below.
+  - To learn more about ACARS, check out the 'AIRCRAFT' section of this webpage: [NOAA Observing Systems](https://www.weather.gov/about/observation-equipment)
+
+  - ##### PARAMETERS
+          name   dtype  required  example         explanation 
+          year:  str,    no,     '2014'          4 digit year (UTC)
+          month: str,    no,     '06'            2 digit month (UTC)
+          day:   str,    no,     '16'            2 digit day (UTC)
+          hour:  str,    no,     '20'            2 digit hour (UTC)
+
+
+  - ### SET UP ACARS DATA CONNECTION
+      - ##### `acars_conn = spy.acars_data('2023', '06', '16', '18')`
+
+  - ### LIST AVAILABLE PROFILES 
+      - ##### `acars_conn.list_profiles()`
+          
+      - This returns a list of available profiles. Copy the ID of one you'd like to access and add it to the following step below:
+
+  - ### GET ACARS DATA 
+      - ##### `acars_conn.get_data('DEN_0025')`
+
+                        
+
    
