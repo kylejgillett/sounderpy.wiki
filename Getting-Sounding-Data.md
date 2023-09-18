@@ -140,7 +140,7 @@
 
   - this Class sets up a 'connection' to ACARS data 
   - to access this data, you must first use `.list_profiles()` to find available profiles for the date provided
-  - to get the data for a desired profile, copy the profile ID (ex: 'DTW_1254') and paste it in `.get_data()`. Examples of how to do this are below.
+  - to get the data for a desired profile, copy the profile ID (ex: 'DTW_1254') and paste it in `.get_profile()`. Examples of how to do this are below.
   - To learn more about ACARS, check out the 'AIRCRAFT' section of this webpage: [NOAA Observing Systems](https://www.weather.gov/about/observation-equipment)
 
   - ##### PARAMETERS
@@ -160,7 +160,7 @@
       - This returns a list of available profiles. Copy the ID of one you'd like to access and add it to the following step below:
 
   - ### GET ACARS DATA 
-      - ##### `acars_conn.get_data('DEN_0025')`
+      - ##### `acars_conn.get_profile('DEN_0025')`
 
                         
 
