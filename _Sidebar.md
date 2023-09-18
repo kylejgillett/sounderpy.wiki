@@ -8,3 +8,4 @@
 * [PLOTTING DATA](https://github.com/kylejgillett/sounderpy/wiki/Plotting-SounderPy-Data)
 * [EXAMPLES](https://github.com/kylejgillett/sounderpy/wiki/Examples)
 * [SOUNDERPY NEWS](https://github.com/kylejgillett/sounderpy/wiki/SounderPy-News)
+* [ABOUT SOUNDERPY](https://github.com/kylejgillett/sounderpy/wiki/About-SounderPy)
