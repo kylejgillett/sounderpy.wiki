@@ -2,13 +2,14 @@
 1. ### sounderpy is available through pip!
 
 
-   Find it on PyPi here: https://pypi.org/project/sounderpy/1.0.0/
+   Find it on PyPi here: https://pypi.org/project/sounderpy/
    ```
    pip install sounderpy
    ```
 2. Make sure your environment has the required dependencies:
 
    - cdsapi>=0.6.1
+   - ecape>0.0.0
    - matplotlib>=3.3.0, <=3.7.1
    - metpy>=1.5.1
    - netcdf4>=1.6.4
