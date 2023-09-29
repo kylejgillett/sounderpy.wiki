@@ -1,16 +1,26 @@
-## SounderPy News
-### A new release of SounderPy will be out soon! (Early August)
-#### Here is a look at what's coming to SounderPy v1.1.0:
-+ A few minor bug fixes
-+ Functionality supporting access to the IGRAv2 radiosonde archive
-+ Functionality for accessing most-recent RAP analysis data
-+ Built in functionality for saving a .png of the 'simple metpy sounding' function
-+ New helper functions!
-   + A function that retrieves the latitude and longitude of a US buoy/CMAN site for marine profile applications
-   + A function that retrieves the latitude and longitude of an IGRAv2 radiosonde site
-   + A function that saves parsed sounding data in a .csv file
-   + A function that saves parsed sounding data in a CM1 input_sounding file
-#### Some of the planned additions to SounderPy:
-+ Give users the option to chose between pressure levels and model levels when using the ERA5
-+ Add functionality supporting access to the IEM Bufkit archive
-+ Increasing SounderPy's plotting capabilities
+## SounderPy News 
+### SounderPy v2.0.5 is OUT! 
+
+SounderPy v2.0.5 will feature a number of new tools, improvements to existing functionality, and a few bug fixes from v2.0.4. 
+ 
+#### New Features
+- Access to Aircraft Communications, Addressing and Reporting System (ACARS) vertical profile data with `acars_data()`
+     - Listing recent profiles for a given date and time: `acars_data(year, month, day, hour).list_profiles()`
+     - Getting a profile after using `.list_profiles`: `acars_data(year, month, day, hour).get_profile(profile)`
+- NCEP FNL 0.25deg Gridded Reanalysis Dataset using the `get_model_data()` function by setting the `method` kwarg to '`ncep`'.
+- Ability to output SounderPy data to a SHARPPY input file. 
+
+ 
+#### Changed
+- Finding station lat-lon data is now condensed into a single function: `get_latlon(station_type, station_id)` where `station_type` can be `buoy`, `raob`, `igra`, `metar`, or `bufkit`.
+     - This change depreciates the following functions: `buoy_latlon()`, `metar_latlon()`, `raob_latlon()`, `igra_latlon()`, `metar_latlon()` and `bufkit_latlon()`.
+- Outputting data to a file is now condensed into a single function: `to_file(file_type, filename)`, where `file_type` can be `csv`, `cm1`, or `sharppy`.
+     - This change depreciates the following functions: `to_csv()` and `to_cm1`. 
+- MetPy sounding and hodograph plots are now more advanced. 
+
+
+#### Fixed
+  - Improved Docs
+  - Corrected Bufkit data output lat-lon data
+
+-----
