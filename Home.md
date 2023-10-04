@@ -30,8 +30,10 @@
 - Iowa State University's RAOB archive [1945-present, depending on station]
 - The IGRAv2 Observed profile archive [1905-present, depending on station]
 - Iowa State University's BUFKIT archive [2011-present, depending on station & model]
-- Penn State University's BUFKIT archive [most-recent run, depending on station & model]
+- Penn State University's BUFKIT archive [most recent run, depending on station & model]
 - UNIDATA THREDDS TDS RAP-most-recent-analysis [now, most recent analysis only]
+- OU Aircraft Communications, Addressing and Reporting System (ACARS) [2019-present]
+- NCEP FNL 0.25deg Gridded Reanalysis Dataset [2021-present]
 
 ## Why SounderPy?
 - Sometimes data is tough to find, and often times is even tougher to get it in the format you like. SounderPy gets you this data!
