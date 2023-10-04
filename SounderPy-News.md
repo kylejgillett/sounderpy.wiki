@@ -1,5 +1,16 @@
 ## SounderPy News 
-### SounderPy v2.0.5 is OUT! 
+### SounderPy v2.0.6 is OUT NOW! 
+
+SounderPy v2.0.6 will feature a few bug fixes to the plotting functions from v2.0.5. 
+ 
+### Fixed
+  - Erroneous dewpoint data from the NCEP-FNL and BUFKIT archived forecasts have been removed. I.e., bad data (considered less than -130C in this case) are set to nans to improve calculations.
+  - MetPy CAPE/CIN calculations were changed from MetPy's `surface_based_cape_cin()` to MetPy's `cape_cin()` which seems to both perform better and handle possibly erroneous data better. This was done for SB, ML & MU CAPE/CIN.
+  - An improved way to set the temperature axis bounds was created to ensure that the profile plots somewhat in the 'middle' of the skew-t for the best possible readability.
+
+
+-----
+### SounderPy v2.0.5 Update: 
 
 SounderPy v2.0.5 will feature a number of new tools, improvements to existing functionality, and a few bug fixes from v2.0.4. 
  
