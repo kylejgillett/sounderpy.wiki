@@ -9,3 +9,7 @@
 * [EXAMPLES](https://github.com/kylejgillett/sounderpy/wiki/Examples)
 * [SOUNDERPY NEWS](https://github.com/kylejgillett/sounderpy/wiki/SounderPy-News)
 * [ABOUT SOUNDERPY](https://github.com/kylejgillett/sounderpy/wiki/About-SounderPy)
+
+Thank you for checking out and using SounderPy! 
+
+Have questions or an issue? Feel free to open a GitHub Issue or Discussion or message me on Twitter (@wxkylegillett)
