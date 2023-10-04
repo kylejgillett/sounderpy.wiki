@@ -1,7 +1,7 @@
 
 ## AUTHORS AND CONTRIBUTORS
-### AUTHOR: Kyle J Gillett 
-##### CONTRIBUTOR: Scott Thomas 
+### AUTHOR: Kyle J Gillett, Central Michigan University  
+##### CONTRIBUTOR: Scott Thomas, NWS Grand Rapids 
 ------
 
 
