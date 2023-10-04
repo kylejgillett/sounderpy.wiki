@@ -9,7 +9,7 @@
 ## CITING SOUNDERPY
 in AMS format:
 
-- Gillett, K., 2023: SounderPy: Vertical Profile Data Retrieval & Analysis Tool for Python (Version 2.0.5). Py-Pi, https://pypi.org/project/sounderpy/
+- Gillett, K., 2023: SounderPy: Vertical Profile Data Retrieval & Analysis Tool for Python (Version 2.0.6). Py-Pi, https://pypi.org/project/sounderpy/
 
 ------
 
