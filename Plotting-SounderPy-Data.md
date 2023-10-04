@@ -1,8 +1,7 @@
-# Making Quick Plots of SunderPy Data:
-#### SounderPy is not currently a tool for plotting, as it's main focus is getting and parsing data. However, for ease of the user, SounderPy does include a quick plotting option to visualize the data. This plotting utility uses MetPy functionality.
+# Making Quick Plots of SounderPy Data:
 
 - ### `metpy_sounding(clean_data, method='show', filename=None)`
-  - this function inputs cleaned profile data through a slightly modified MetPy sounding plot script. As mentioned above, SounderPy is a tool for accessing and processing sounding data, and as such this is only a very simple built-in plotting tool
+  - this function inputs cleaned profile data through a simple sounding that uses MetPy skew-t and hodograph functionality.
   - ##### PARAMETERS
           name         dtype    required   example      explanation 
           clean_data:  dict,      yes,    clean_data    a dict of cleaned profile data acquired from the above functions. 
@@ -14,7 +13,7 @@
           spy.metpy_sounding(clean_data)
 -----
 - ### `metpy_hodograph(clean_data, method='show', filename=None)`
-  - this function inputs cleaned profile data through a slightly modified MetPy hodograph plot script. As mentioned above, SounderPy is a tool for accessing and processing sounding data, and as such this is only a very simple built-in plotting tool
+  - this function inputs cleaned profile data through a simple hodograph that uses MetPy hodograph functionality.
   - ##### PARAMETERS
           name         dtype    required   example      explanation 
           clean_data:  dict,    yes,       clean_data   a dict of cleaned profile data acquired from the above functions. 
