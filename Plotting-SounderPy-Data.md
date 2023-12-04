@@ -27,8 +27,8 @@
 ------
 ### EXAMPLE HODOGRAPH: 
 
-<img src="https://raw.githubusercontent.com/kylejgillett/sounderpy/main/images/sounderpy_v2-1-0_example-hodograph.png" width="600">
+<img src="https://raw.githubusercontent.com/kylejgillett/sounderpy/main/images/sounderpy_v2-0-6_example-hodograph.png" width="600">
 
 
 ### EXAMPLE SOUNDING: 
-<img src="https://raw.githubusercontent.com/kylejgillett/sounderpy/main/images/sounderpy_v2-1-0_example-sounding.png" width="600">
+<img src="https://raw.githubusercontent.com/kylejgillett/sounderpy/main/images/sounderpy_v2-0-6_example-sounding.png" width="600">
